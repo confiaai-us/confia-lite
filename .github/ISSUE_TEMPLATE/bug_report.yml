@@ -1,0 +1,142 @@
+name: Bug report
+description: Something in CONFIA Lite didn't work the way it should
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Bug reports from this preview are genuinely useful.
+
+        ### Before you write anything — one important note
+
+        **This issue will be a public web page.** CONFIA exists so your documents stay on your machine. Don't undo that here.
+
+        Describe what went wrong rather than pasting the content. If a document caused the problem, say "a 12-page PDF with tables" — don't attach the document. If CONFIA gave a wrong answer, say "it gave the wrong figure for a number in a table" — don't paste the figure.
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not included any private or personal content in this report
+          required: true
+
+  - type: checkboxes
+    id: known-issues
+    attributes:
+      label: Known rough edges
+      description: These are already known and being worked on. Please check before filing.
+      options:
+        - label: My issue is not "document search didn't find an answer that's in my file"
+          required: false
+        - label: My issue is not "dictation got a name wrong"
+          required: false
+        - label: My issue is not "the first response after launch was slow"
+          required: false
+        - label: My issue is not "my browser showed a certificate warning"
+          required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of CONFIA?
+      options:
+        - Installing
+        - Starting or quitting
+        - Chat
+        - Knowledge Vault (documents)
+        - Voice dictation
+        - Meeting summaries
+        - Translator
+        - Tasks
+        - Coding agent
+        - Image generation
+        - Settings or account
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see? If there was an error message, quote it.
+      placeholder: CONFIA showed a blank screen after I clicked...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What would someone else do to see the same thing?
+      placeholder: |
+        1. Open CONFIA Lite
+        2. Go to...
+        3. Click...
+        4. This happens
+    validations:
+      required: true
+
+  - type: dropdown
+    id: repeatable
+    attributes:
+      label: Does it happen every time?
+      options:
+        - Every time
+        - Most times
+        - Happened once
+        - Haven't tried again
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: CONFIA version
+      description: Shown in Settings → About
+      value: "7.2.0"
+    validations:
+      required: true
+
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description: Apple menu → About This Mac
+      placeholder: "14.6"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: chip
+    attributes:
+      label: Mac processor
+      description: Apple menu → About This Mac
+      options:
+        - Apple M1 / M1 Pro / M1 Max / M1 Ultra
+        - Apple M2 / M2 Pro / M2 Max / M2 Ultra
+        - Apple M3 / M3 Pro / M3 Max
+        - Apple M4 or newer
+        - Intel
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: |
+        Screenshots help, as long as nothing private is visible in them.
+        Drag images into this box to attach them.
+    validations:
+      required: false
