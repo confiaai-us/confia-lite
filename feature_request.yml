@@ -1,0 +1,38 @@
+name: Feature request
+description: Something CONFIA Lite should be able to do
+title: "[Request]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        CONFIA Lite is a free preview built by one person. Requests are read, but most won't make it into Lite — some are already planned for the paid editions, and some are deliberately out of scope.
+
+        **Already known and not planned for Lite:** scanned document support (OCR), web search, weather, news, multiple user accounts, messaging between people, Windows or Linux, sync between machines.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task, not the feature. "I need to search my scanned receipts" tells me more than "add OCR."
+    validations:
+      required: true
+
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you handle it now?
+      description: What's your current workaround, if you have one?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How much does this matter to you?
+      options:
+        - I can't use CONFIA for my work without it
+        - It would save me real time
+        - Nice to have
+    validations:
+      required: true
