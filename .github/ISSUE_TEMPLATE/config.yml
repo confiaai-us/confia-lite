@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Installation help
+    url: https://github.com/confiaai-us/confia-lite/blob/main/INSTALL.md
+    about: Read the install guide first — most setup problems are covered there, including the certificate warning and Ollama errors.
+  - name: Licensing, commercial use, or anything private
+    url: https://confiaai.us
+    about: Email mail@confiaai.us. Don't open a public issue for licence questions or anything you'd rather not post publicly.
