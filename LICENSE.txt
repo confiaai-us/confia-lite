@@ -1,0 +1,278 @@
+CONFIA LITE
+END USER LICENCE AGREEMENT
+Software Licence for Personal, Non-Commercial Use
+
+Licensor:        CONFIA AI LLC, a Colorado limited liability company
+Product:         CONFIA Lite (the "Software")
+Edition:         Lite — single user, personal, non-commercial
+Platform:        macOS (Apple Silicon)
+Version:         7.2.0
+Effective date:  18 December 2026
+
+IMPORTANT — READ CAREFULLY. This End User Licence Agreement (this "Agreement") is a
+legal agreement between you, an individual ("You" or "Licensee"), and CONFIA AI LLC
+("Licensor"). By installing, copying, accepting this Agreement on screen, or otherwise
+using the Software, You agree to be bound by its terms. If You do not agree, do not
+install or use the Software.
+
+
+1. DEFINITIONS
+
+1.1 "Software" means CONFIA Lite in object-code form, including its launcher, backend
+service, user interface, bundled data files and accompanying documentation, together
+with any updates Licensor makes available. The Software does not include any AI Model.
+
+1.2 "AI Model" means any machine-learning model weights, checkpoint or similar artifact
+that the Software loads or invokes and that is obtained by You from a third party.
+
+1.3 "Device" means a single physical computer owned or controlled by You.
+
+1.4 "Personal Use" means use by You, as a single natural person, for Your own private
+purposes, and not for or in connection with any Commercial Use.
+
+1.5 "Commercial Use" means any use of the Software in, for, or in support of a business,
+trade, profession, occupation or other activity carried on for income, compensation or
+other commercial advantage, whether or not the Software itself generates revenue.
+Commercial Use includes use by a sole proprietor, freelancer, independent contractor or
+self-employed person in connection with that person's practice, and use by or on behalf
+of any entity, employer, client or institution.
+
+1.6 "Your Content" means any document, file, text, recording, message or other data You
+supply to, create in, or store within the Software.
+
+
+2. GRANT OF LICENCE
+
+2.1 Subject to Your continuing compliance with this Agreement, Licensor grants You a
+personal, limited, non-exclusive, non-transferable, non-sublicensable and revocable
+licence to install and use one (1) copy of the Software on one (1) Device, by one (1)
+natural person, solely for Personal Use.
+
+2.2 No fee is payable for the licence granted in Section 2.1.
+
+2.3 The Software is licensed, not sold. Licensor and its affiliates reserve all rights
+not expressly granted.
+
+
+3. SINGLE USER
+
+3.1 The licence granted is to one natural person. The Software may not be used by,
+shared with, or made available to any other person, including members of Your household,
+colleagues, clients or employees, whether simultaneously or in turn.
+
+3.2 You may not create multiple user accounts within the Software for use by different
+people, and You may not make the Software available to any other person over a network
+or otherwise.
+
+3.3 For the avoidance of doubt, Section 3.2 does not restrict Your own access to Your
+own installation from another device belonging to You, over Your own private network.
+The restriction is on use by other people, not on the number of Your own devices from
+which You reach Your single installation.
+
+
+4. COMMERCIAL USE REQUIRES A SEPARATE LICENCE
+
+4.1 This Agreement does not permit Commercial Use of the Software in any form.
+
+4.2 Commercial Use requires a separate written licence from Licensor, which may be
+subject to a fee. To enquire, contact Licensor at mail@confiaai.us.
+
+4.3 Any Commercial Use without such a licence is a material breach of this Agreement and
+terminates the licence granted in Section 2 immediately and automatically.
+
+
+5. RESTRICTIONS
+
+You shall not, and shall not permit any other person to:
+
+(a) copy, distribute, publish, transmit, sell, resell, rent, lease, lend, sublicense or
+    otherwise transfer the Software or any part of it;
+
+(b) reverse engineer, decompile, disassemble or otherwise attempt to derive the source
+    code, structure or algorithms of the Software, except and only to the extent that
+    applicable law expressly permits despite this limitation;
+
+(c) modify, adapt, translate or create derivative works of the Software;
+
+(d) remove, obscure or alter any proprietary notice, licence notice, attribution or
+    trademark appearing in or on the Software;
+
+(e) circumvent, disable or interfere with any licensing, edition-gating, authentication
+    or access-control mechanism of the Software, or use any feature not enabled in the
+    Lite edition;
+
+(f) host, operate or make the Software available as a service, bureau, appliance or
+    hosted offering for the benefit of any other person;
+
+(g) use the Software, or any output of it, to develop, train or improve a competing
+    product; or
+
+(h) use the Software in violation of any applicable law or regulation.
+
+
+6. THIRD-PARTY COMPONENTS AND AI MODELS
+
+6.1 The Software incorporates open-source and third-party components licensed under
+their own terms. Those terms are set out in the notices accompanying the Software and
+govern Your use of those components. Where a third-party licence grants You rights
+broader than this Agreement with respect to that component, that licence controls as to
+that component.
+
+6.2 The Software does not include any AI Model. The Software is designed to operate with
+one or more AI Models that You obtain separately from third parties. Your acquisition
+and use of any AI Model is governed solely by the terms imposed by that model's provider.
+
+6.3 Some AI Models are distributed under terms that impose use restrictions,
+acceptable-use policies, or obligations that pass to downstream recipients. You are
+solely responsible for identifying, reading and complying with the terms applicable to
+any AI Model You obtain. Licensor does not distribute, sublicense, endorse or make any
+representation or warranty concerning any AI Model, and any reference to a particular
+model in the Software or its documentation is for convenience only and is not a
+recommendation or a grant of rights.
+
+
+7. OFFLINE OPERATION; NO COLLECTION OF YOUR DATA
+
+7.1 The Software is designed to operate without network connectivity. Licensor does not
+collect, receive, transmit, store or process Your Content. The Software contains no
+telemetry, analytics, usage reporting or remote logging.
+
+7.2 Licensor maintains an automated test which exercises the Software's principal
+functions with outbound network access blocked at the operating system level, and which
+fails if any connection beyond the Licensee's own machine is attempted. As at the date of
+this Agreement that test records no such attempt.
+
+7.3 The sole exception is the acquisition of an AI Model and any first-run assets, which
+occurs only with Your express action and consent and is directed to the third party
+supplying them, not to Licensor.
+
+7.4 Because Licensor receives no data from the Software, Licensor cannot retrieve,
+restore or recover Your Content under any circumstances.
+
+
+8. YOUR CONTENT
+
+8.1 You retain all right, title and interest in Your Content. Licensor claims no
+ownership of and no licence to Your Content.
+
+8.2 Your Content is stored locally on Your Device. The Software does not encrypt Your
+Content at rest; where disk encryption is in use it is provided by Your operating system
+and not by the Software. You are solely responsible for maintaining backups. Licensor has
+no access to Your Content and no ability to assist in its recovery.
+
+
+9. NO PROFESSIONAL ADVICE; OUTPUT IS NOT GUARANTEED
+
+9.1 Output produced by the Software is generated by an AI Model and may be inaccurate,
+incomplete, outdated, biased or misleading. Output may appear confident and authoritative
+while being wrong.
+
+9.2 Output does not constitute legal, medical, tax, accounting, financial, engineering or
+other professional advice, and must not be relied upon as such. You are solely
+responsible for independently verifying any output before acting on it, and for all
+consequences of any use You make of it.
+
+9.3 The Software is not a medical device and is not intended for the diagnosis,
+treatment, cure or prevention of any condition.
+
+
+10. DISCLAIMER OF WARRANTIES
+
+10.1 THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR DISCLAIMS ALL WARRANTIES,
+EXPRESS, IMPLIED OR STATUTORY, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT AND QUIET ENJOYMENT.
+
+10.2 Licensor does not warrant that the Software will be uninterrupted, error-free,
+secure, or that it will meet Your requirements.
+
+10.3 Some jurisdictions do not allow the exclusion of certain warranties, so some of the
+above exclusions may not apply to You.
+
+
+11. LIMITATION OF LIABILITY
+
+11.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR SHALL NOT BE LIABLE FOR
+ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE OR EXEMPLARY DAMAGES, OR FOR
+ANY LOSS OF PROFITS, REVENUE, DATA, GOODWILL OR BUSINESS INTERRUPTION, ARISING OUT OF OR
+RELATING TO THIS AGREEMENT OR THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY.
+
+11.2 LICENSOR'S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT
+SHALL NOT EXCEED THE GREATER OF (a) THE AMOUNTS ACTUALLY PAID BY YOU TO LICENSOR FOR THE
+SOFTWARE IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM, AND (b) FIFTY UNITED STATES
+DOLLARS (USD $50).
+
+11.3 Some jurisdictions do not allow the limitation of liability for certain damages, so
+some of the above limitations may not apply to You.
+
+
+12. TERM AND TERMINATION
+
+12.1 This Agreement takes effect when You first accept it or install the Software,
+whichever is earlier, and continues until terminated.
+
+12.2 This Agreement and the licence granted terminate automatically and without notice if
+You breach any of its terms.
+
+12.3 You may terminate at any time by ceasing all use and removing the Software from Your
+Device.
+
+12.4 On termination You shall immediately cease all use of the Software and delete all
+copies. Sections 5, 6, 8, 9, 10, 11, 15, 16 and 17 survive termination.
+
+
+13. UPDATES AND SUPPORT
+
+13.1 Licensor has no obligation to provide updates, upgrades, bug fixes or technical
+support under this Agreement.
+
+13.2 Any update Licensor makes available is governed by this Agreement unless accompanied
+by separate terms, in which case those terms govern that update.
+
+
+14. EXPORT COMPLIANCE
+
+14.1 The Software may include or enable encryption functionality and is subject to the
+export control laws of the United States and other jurisdictions. You shall comply with
+all such laws and shall not export, re-export or make the Software available to any
+embargoed or restricted country, entity or person.
+
+
+15. INTELLECTUAL PROPERTY AND TRADEMARKS
+
+15.1 The Software and all intellectual property rights in it are and remain the exclusive
+property of Licensor and its affiliates.
+
+15.2 CONFIA and the CONFIA logo are trademarks of CONFIA Holdings LLC. Nothing in this
+Agreement grants You any right to use those marks. You may not use them in connection
+with any product, service or distribution without prior written permission.
+
+
+16. GOVERNING LAW AND VENUE
+
+16.1 This Agreement is governed by the laws of the State of Colorado, without regard to
+its conflict of laws principles. The United Nations Convention on Contracts for the
+International Sale of Goods does not apply.
+
+16.2 The state and federal courts located in Arapahoe County, Colorado shall have
+exclusive jurisdiction, and You consent to personal jurisdiction and venue there.
+
+
+17. GENERAL
+
+17.1 Entire agreement. This Agreement is the entire agreement between the parties
+regarding the Software and supersedes all prior understandings.
+
+17.2 Severability. If any provision is held unenforceable, it shall be modified to the
+minimum extent necessary and the remainder shall continue in effect.
+
+17.3 No waiver. Failure to enforce any provision is not a waiver of it.
+
+17.4 Assignment. You may not assign this Agreement. Licensor may assign it freely.
+
+17.5 Contact. CONFIA AI LLC, 17200 E Iliff Ave, Ste A12 PMB 1004, Aurora, CO 80013,
+United States of America. mail@confiaai.us
+
+
+BY INSTALLING OR USING THE SOFTWARE, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS AGREEMENT,
+UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS TERMS.
